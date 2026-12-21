@@ -6,6 +6,12 @@ Last updated: 20261221
 
 ## Released in 20261221
 
+### Changed: the Sponsor button
+- It comes from the indevlin organisation's defaults; this repository's `.github/FUNDING.yml` is gone.
+
+### Changed: workflows
+- Tests run on Linux and Windows, no longer on macOS.
+
 ### Changed: workflows
 - Tests run on every push to dev, and no longer again on main, which only ever gets what dev has.
 - `.github/workflows/wiki.yml` copies the README, the changelog and `docs/` to the wiki.
